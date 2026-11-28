@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primary 6 English Review - Mr / Ali Atef</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#e6f2ff 0%,#f3ecff 100%);font-family:Arial,Helvetica,sans-serif;color:#000;font-weight:bold;font-size:26px;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.badge{display:inline-block;border:3px solid #000;border-radius:14px;padding:8px 18px;font-size:26px}
+.b1{background:#bfe0ff}.b2{background:#ffc9e0}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.title{background:linear-gradient(90deg,#1f6fd1,#7a4fd6,#d6417f);color:#fff;border-radius:40px;text-align:center;font-size:44px;padding:18px;margin:10px 0;text-shadow:0 2px 4px rgba(0,0,0,.4)}
+.center{text-align:center}
+.name{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.name input{flex:1;min-width:240px;font-size:28px;font-weight:bold;padding:12px;border:3px solid #000;border-radius:12px;color:#000}
+.note{background:#d9ecff;border:3px solid #1f6fd1;border-radius:14px;padding:12px;font-size:24px}
+h2{color:#000;border:3px solid #000;margin:30px 0 12px;padding:12px 16px;font-size:30px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-radius:16px}
+h2 small{background:#fff;border:2px solid #000;border-radius:10px;padding:2px 12px;font-size:24px}
+.s1{background:#bfe0ff}.s2{background:#c4f0d8}.s3{background:#e2d4ff}.s4{background:#ffd2e4}
+.hdr{font-size:24px;color:#333;margin:0 0 6px}
+.c0{background:#e3f0ff!important;border-color:#1f6fd1!important}.c1{background:#e0f7ea!important;border-color:#1a9a5a!important}.c2{background:#efe6ff!important;border-color:#7a4fd6!important}.c3{background:#ffe3ee!important;border-color:#d6417f!important}.c4{background:#ffe9db!important;border-color:#e0661f!important}.c5{background:#dff6f6!important;border-color:#17a0a0!important}
+.ok-card{background:#d4f7dc!important;border-color:#0b7a28!important}.no-card{background:#ffe0e0!important;border-color:#c0001a!important}
+.q{background:#fff;border:4px solid #b8b8d8;border-radius:16px;padding:16px;margin:14px 0}
+.q p{margin:0 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{display:block;padding:14px;border:3px solid #444;border-radius:14px;background:#f4f7ff;cursor:pointer;font-size:26px;font-weight:bold;color:#000;text-align:left;font-family:inherit}
+.opt:hover:not(:disabled){background:#d9e8ff}
+.opt.right{background:#b6f0c4;border-color:#0b7a28}
+.opt.wrongc{background:#ffc4c4;border-color:#c0001a}
+.opt:disabled{cursor:default;opacity:1;color:#000}
+.passage{background:#fff;border:4px solid #b8b8d8;border-radius:16px;padding:16px;margin:14px 0;line-height:2.3}
+.wordbox{display:inline-block;border:3px solid #4a2fb0;background:#e6dcff;border-radius:12px;padding:8px 16px;margin:0 0 12px}
+.blank{width:210px;font-size:26px;font-weight:bold;padding:6px 10px;border:3px solid #4a2fb0;border-radius:10px;text-align:center;color:#000;font-family:inherit}
+.blank.ok{background:#b6f0c4;border-color:#0b7a28}.blank.no{background:#ffc4c4;border-color:#c0001a}
+.chk{font-size:24px;font-weight:bold;border:3px solid #0b5a8a;background:#1f8fd1;color:#fff;border-radius:10px;padding:4px 14px;cursor:pointer;font-family:inherit}
+.chk:disabled{background:#aaa;border-color:#777}
+.ans{color:#0b6a20}
+.fb{margin-top:8px;font-size:26px}
+.good{color:#0b7a28}.bad{color:#c0001a}
+.ok-card{border-color:#0b7a28!important;background:#eafaee!important}
+.no-card{border-color:#c0001a!important;background:#fff0f0!important}
+.tray{min-height:70px;border:3px dashed #7a4fd6;border-radius:14px;padding:8px;margin:8px 0;background:#f6f1ff}
+.chip{display:inline-block;font-size:26px;font-weight:bold;font-family:inherit;color:#000;background:#d9e8ff;border:3px solid #1f6fd1;border-radius:12px;padding:6px 14px;margin:4px;cursor:pointer}
+.chip.used{background:#ddd;border-color:#999;color:#999}
+.chip.put{background:#ffd2e4;border-color:#d6417f}
+.btn{font-family:inherit;font-size:28px;font-weight:bold;border:3px solid #173f87;border-radius:14px;padding:14px 28px;cursor:pointer;background:#2b6fe0;color:#fff}
+.btn.sm{font-size:24px;padding:8px 18px}
+.btn.gray{background:#666;border-color:#222}
+a.wa{display:block;text-align:center;background:#1a9a4a;color:#fff;font-size:28px;border-radius:14px;padding:16px;text-decoration:none;margin:12px 0;border:3px solid #0b5a28}
+#result{display:none;background:#fff;border:4px solid #000;border-radius:16px;padding:18px;margin:18px 0;text-align:center}
+#result .big{font-size:64px}
+.footer{margin:30px auto 10px;text-align:center;background:linear-gradient(90deg,#1f6fd1,#7a4fd6,#d6417f);color:#fff;border-radius:40px;font-size:34px;padding:14px;text-shadow:0 2px 4px rgba(0,0,0,.4)}
+.particle{position:fixed;pointer-events:none;z-index:9999;font-size:34px}
+#toast{position:fixed;left:50%;top:30%;transform:translate(-50%,-50%) scale(.6);z-index:10000;pointer-events:none;opacity:0;text-align:center;font-size:56px;padding:20px 40px;border-radius:30px;border:5px solid #000;color:#fff;max-width:92vw;text-shadow:0 2px 4px rgba(0,0,0,.5)}
+#toast.good{background:linear-gradient(135deg,#17a34a,#1f6fd1)}
+#toast.bad{background:linear-gradient(135deg,#d6213a,#7a2fb0)}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}80%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+#toast.show{animation:pop 1.6s ease forwards}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.shake{animation:shake .3s ease 3}
+@media(max-width:700px){body{font-size:22px}.opts{grid-template-columns:1fr}.title{font-size:32px}.opt,.chip,.blank{font-size:22px}.blank{width:150px}#toast{font-size:38px}.badge{font-size:22px}h2{font-size:24px}}
+</style></head><body><div class="wrap">
+<div class="top"><div class="badge b1">Mr / Ali Atef</div><div class="badge b2">6th Primary - English</div></div>
+<div class="title">⭐ PRIMARY 6 REVIEW ⭐</div>
+<div class="center" style="font-size:32px">Mr / Ali Atef</div>
+<div class="name"><label for="sname">NAME:</label><input id="sname" placeholder="Write your full name here" autocomplete="name"></div>
+<div class="note">Answer each question and see the result right away. Correct = 🎉 celebration. Wrong = "Noooo!" and you will see the right answer. At the end press <b>Finish</b> to see your score (<b>50 marks</b>).</div>
+<div id="exam"></div>
+<div class="center"><button class="btn" onclick="finish()">Finish and see my score</button></div>
+<div id="result"></div>
+<div class="footer">Mr / Ali Atef</div>
+</div>
+<div id="toast"></div>
+<script>
+var PHONE="201557720775", TOTAL=50;
+var T=[
+{mcq:[["Ancient Egyptians carved statues from .................",["clay","granite","linen","papyrus"],1],["You ................ turn off lights to save energy.",["mustn't","shouldn't","should","didn't"],2],["She ................ to Aswan last year.",["go","goes","went","going"],2],["Go to the ................ when you don't know where to go.",["information desk","toy shop","swimming pool","bedroom"],0]],
+ box:"views - education - smart - reduce - luxury",parts:["Al Galala City is a modern city in Egypt. It was part of a national plan to "," crowding in older cities. Today, it is one of Egypt's leading "," cities with clean air and sea views. The city has "," hotels, beaches, and a famous cable car. Al Galala is also a center for "," and science."],cl:[["reduce"],["smart"],["luxury"],["education"]],
+ form:[["Did the Ancient Egyptians ................ (used) linen to wrap mummies?",["use"]],["You must ................ (finished) your homework.",["finish"]]],
+ ord:[[["used","Ancient Egyptians","papyrus","write","to"],["Ancient Egyptians used papyrus to write"]],[["on","a science","had","We","class","Monday"],["We had a science class on Monday","On Monday we had a science class"]]]},
+{mcq:[["We ................ protect the Earth from pollution.",["mustn't","shouldn't","must","didn't"],2],["They ................ to the museum yesterday.",["go","goes","went","going"],2],["The Grand Egyptian Museum shows the history of ................ Egypt.",["modern","ancient","future","small"],1],["We make ................ from oil.",["plastic","paper","bricks","glass"],0]],
+ box:"unity - sticks - strength - bundle - sons",parts:["A long time ago, an old man had three "," . They always argued. The father gave them a "," of sticks. They couldn't break it. Then he gave them single sticks. They broke them easily. He said, \""," gives "," .\""],cl:[["sons"],["bundle"],["unity"],["strength"]],
+ form:[["................ (Does) you enjoy the trip last week?",["did"]],["We shouldn't ................ (wasted) water.",["waste"]]],
+ ord:[[["did","Where","find","they","gold"],["Where did they find gold"]],[["countries","other","Egypt","oil","sells","to"],["Egypt sells oil to other countries"]]]},
+{mcq:[["You ................ run in the classroom.",["mustn't","should","must","are"],0],["He ................ a new car last year.",["buy","buys","bought","buying"],2],["We use ................ to light our homes and charge our phones.",["water","energy","paper","sand"],1],["Ancient Egyptians used ................ to make pots and jars.",["bricks","papyrus","gold","clay"],3]],
+ box:"eternal - alabaster - ceremonies - symbol - afterlife",parts:["The Lotus Chalice is made of "," . It looks like a white lotus flower with two handles. It was used in special "," like funeral rituals. It is a "," of eternal life and beauty. People believed it helped the king live forever in the "," ."],cl:[["alabaster"],["ceremonies"],["symbol"],["afterlife"]],
+ form:[["................ (Does) she go to the museum last Friday?",["did"]],["We shouldn't ................ (polluted) the air.",["pollute"]]],
+ ord:[[["mustn't","electrical","touch","You","wires"],["You mustn't touch electrical wires"]],[["is","Egypt","one","of","the oldest","countries"],["Egypt is one of the oldest countries"]]]},
+{mcq:[["Tourists can take a ................ to learn more about the museum.",["suitcase","guided tour","swimming pool","restaurant"],1],["Gases from cars, buses and factories can ................ the air.",["pollute","clean","charge","protect"],0],["We ................ turn off devices when not in use.",["shouldn't","didn't","mustn't","should"],3],["She ................ her grandparents last week.",["visit","visits","visited","visiting"],2]],
+ box:"water - flooding - drought - crops - electricity",parts:["The High Dam is a huge wall in Aswan. It stops the river from "," and keeps water for people to use during the year. It helps farmers grow more "," with regular water. It also produces clean "," for homes and factories. It protects Egypt from "," ."],cl:[["flooding"],["crops"],["electricity"],["drought"]],
+ form:[["Who did Ali ................ (visits) last Friday?",["visit"]],["You ................ (mustn't) listen to the teacher.",["must"]]],
+ ord:[[["is","Al Galala","a","city","smart"],["Al Galala is a smart city"]],[["must","We","help","friends","our"],["We must help our friends"]]]},
+{mcq:[["Egypt has many valuable treasures ................ the ground.",["beside","off","under","next"],2],["You ................ waste water.",["must","should","are","shouldn't"],3],["Ahmed ................ angry with his friends last week.",["is","are","was","were"],2],["When something is ................, it's from a very long time ago.",["ancient","modern","new","creative"],0]],
+ box:"protects - sustainable - fuel - environment - jobs",parts:["Benban uses clean, "," energy, reducing pollution and keeping the air safe. It also creates thousands of "," for engineers, builders, and people from nearby villages. The project is important because it saves money by using sunlight instead of expensive "," , protects the "," , and brings jobs to Upper Egypt."],cl:[["sustainable"],["jobs"],["fuel"],["environment"]],
+ form:[["We shouldn't ................ (played) with knives.",["play"]],["Did Sara ................ (bakes) a cake yesterday?",["bake"]]],
+ ord:[[["oil","do","Egypt","find","we","Where","in"],["Where do we find oil in Egypt"]],[["gold","use","People","to","jewelry","make"],["People use gold to make jewelry"]]]}];
+var L="ABCD",SC=0,WRONG=[],ITEMS=[],html="";
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function norm(s){return s.toLowerCase().replace(/[.,;:!?"]/g,"").replace(/\s+/g," ").trim()}
+function sec(c,t,m){return '<h2 class="'+c+'"><span>'+t+'</span><small>'+m+'</small></h2>'}
+var n=0;
+html+=sec("s1","1 CHOOSE THE CORRECT ANSWER FROM A, B, C OR D","10 MARKS");
+T.forEach(function(t,ti){t.mcq.forEach(function(q,qi){n++;var id="m"+ti+"_"+qi;ITEMS.push({id:id,done:false,label:"Choose - Q"+n,pts:.5,ans:L[q[2]]+". "+q[1][q[2]]});
+ html+='<div class="q" id="'+id+'"><p>'+n+'. '+esc(q[0])+'</p><div class="opts">'+q[1].map(function(o,i){return '<button class="opt" onclick="pickM(\''+id+'\','+ti+','+qi+','+i+',this)">'+L[i]+'. '+esc(o)+'</button>'}).join("")+'</div><div class="fb"></div></div>'})});
+html+=sec("s2","2 READ AND COMPLETE THE TEXT WITH THE WORDS IN THE BOX","10 MARKS");
+T.forEach(function(t,ti){html+='<div class="passage" id="p'+ti+'"><span class="wordbox">'+esc(t.box)+'</span><br>';
+ for(var b=0;b<4;b++){var id="c"+ti+"_"+b;ITEMS.push({id:id,done:false,label:"Complete - Text "+(ti+1)+" ("+(b+1)+")",pts:.5,ans:t.cl[b][0]});
+  html+=esc(t.parts[b])+'<b>('+(b+1)+')</b> <span id="'+id+'"><input class="blank" id="'+id+'i" autocomplete="off" autocapitalize="none" spellcheck="false" onkeydown="if(event.key==\'Enter\')chkC('+ti+','+b+')"> <button class="chk" id="'+id+'b" onclick="chkC('+ti+','+b+')">✔</button> <span class="ans" id="'+id+'a"></span></span> '}
+ html+=esc(t.parts[4])+'</div>'});
+html+=sec("s3","3 READ AND WRITE THE CORRECT FORM OF THE WORD(S) BETWEEN BRACKETS","20 MARKS");
+n=0;T.forEach(function(t,ti){t.form.forEach(function(f,fi){n++;var id="f"+ti+"_"+fi;ITEMS.push({id:id,done:false,label:"Correct form - Q"+n,pts:2,ans:f[1][0]});
+ html+='<div class="q" id="'+id+'"><p>'+n+'. '+esc(f[0])+'</p><input class="blank" id="'+id+'i" autocomplete="off" autocapitalize="none" spellcheck="false" onkeydown="if(event.key==\'Enter\')chkF('+ti+','+fi+')"> <button class="chk" id="'+id+'b" onclick="chkF('+ti+','+fi+')">✔ Check</button><div class="fb" id="'+id+'f"></div></div>'})});
+html+=sec("s4","4 PUT THE WORDS IN THE CORRECT ORDER TO MAKE SENTENCES","10 MARKS");
+n=0;T.forEach(function(t,ti){t.ord.forEach(function(o,oi){n++;var id="o"+ti+"_"+oi;ITEMS.push({id:id,done:false,label:"Order - Q"+n,pts:1,ans:o[1][0]+"."});
+ var ws=o[0].map(function(w,i){return [w,i]}).sort(function(a,b){return (a[0].length*7+a[1]*3)%5-(b[0].length*7+b[1]*3)%5||a[1]-b[1]});
+ html+='<div class="q" id="'+id+'"><p>'+n+'. Tap the words in order:</p><div class="tray" id="'+id+'t"></div><div id="'+id+'w">'+ws.map(function(x){return '<button class="chip" data-w="'+esc(x[0])+'" onclick="addW(\''+id+'\',this)">'+esc(x[0])+'</button>'}).join("")+'</div><button class="btn sm gray" id="'+id+'r" onclick="clrW(\''+id+'\')">↺ Clear</button> <button class="chk" id="'+id+'b" onclick="chkO('+ti+','+oi+')">✔ Check</button><div class="fb" id="'+id+'f"></div></div>'})});
+document.getElementById("exam").innerHTML=html;document.querySelectorAll("#exam .q,#exam .passage").forEach(function(e,i){e.classList.add("c"+(i%6))});
+function item(id){for(var i=0;i<ITEMS.length;i++)if(ITEMS[i].id===id)return ITEMS[i]}
+/* effects */
+var SH=["⭐","🌟","✨","🎈","🎉","🎊","💜","💙","💚","🧡"];
+function burst(x,y,k){for(var i=0;i<(k||24);i++){var e=document.createElement("div");e.className="particle";e.textContent=SH[Math.floor(Math.random()*SH.length)];e.style.left=x+"px";e.style.top=y+"px";document.body.appendChild(e);var a=Math.random()*6.283,d=80+Math.random()*180;
+ e.animate([{transform:"translate(0,0) scale(1) rotate(0)",opacity:1},{transform:"translate("+Math.cos(a)*d+"px,"+(Math.sin(a)*d-80+160)+"px) scale("+(.5+Math.random())+") rotate("+(Math.random()*360-180)+"deg)",opacity:0}],{duration:1000+Math.random()*800,easing:"cubic-bezier(.2,.7,.3,1)"}).onfinish=(function(z){return function(){z.remove()}})(e)}}
+function balloons(){var w=innerWidth,h=innerHeight;for(var i=0;i<14;i++){(function(i){setTimeout(function(){var e=document.createElement("div");e.className="particle";e.textContent=["🎈","🎈","⭐","🎉"][i%4];e.style.left=(Math.random()*(w-50))+"px";e.style.top=h+"px";e.style.fontSize="52px";document.body.appendChild(e);
+ e.animate([{transform:"translateY(0)",opacity:1},{transform:"translateY(-"+(h+100)+"px) rotate("+(Math.random()*40-20)+"deg)",opacity:.9}],{duration:2200+Math.random()*1200,easing:"ease-out"}).onfinish=function(){e.remove()}},i*80)})(i)}}
+var CHEERS=["Great job! 🌟","Excellent! 🎉","Super! ⭐","Well done! 🎈","Awesome! 🏆","Fantastic! 🎊","Bravo! 👏","Genius! 🧠✨","Yes!!! 🥳","You rock! 🎸"];
+function toast(t,c){var e=document.getElementById("toast");e.className="";void e.offsetWidth;e.textContent=t;e.className=c+" show"}
+var WS=["🙈","😜","🤪","🐵","🙊","😵","🤡","🦆","🐸","😹"];
+function funny(){var w=innerWidth;for(var i=0;i<16;i++){(function(i){setTimeout(function(){var e=document.createElement("div");e.className="particle";e.textContent=WS[Math.floor(Math.random()*WS.length)];e.style.left=(Math.random()*(w-50))+"px";e.style.top="-60px";e.style.fontSize=(40+Math.random()*40)+"px";document.body.appendChild(e);e.animate([{transform:"translateY(0) rotate(0)",opacity:1},{transform:"translateY("+(innerHeight+80)+"px) rotate("+(Math.random()*720-360)+"deg)",opacity:1}],{duration:1400+Math.random()*900,easing:"ease-in"}).onfinish=function(){e.remove()}},i*70)})(i)}}
+function flash(c){var f=document.createElement("div");f.style.cssText="position:fixed;inset:0;z-index:9998;pointer-events:none;background:"+c;document.body.appendChild(f);f.animate([{opacity:.45},{opacity:0}],{duration:700}).onfinish=function(){f.remove()}}
+function stars(){for(var k=0;k<4;k++)(function(k){setTimeout(function(){burst(innerWidth*(.15+Math.random()*.7),innerHeight*(.2+Math.random()*.4),30)},k*250)})(k)}
+function yes(el){var r=el.getBoundingClientRect();burst(r.left+r.width/2,Math.max(80,r.top+20),34);balloons();stars();flash("radial-gradient(circle,#7af0a8,#7ab8ff,transparent)");toast(CHEERS[Math.floor(Math.random()*CHEERS.length)],"good")}
+function no(el){el.classList.add("shake");funny();flash("radial-gradient(circle,#ff7a8a,#b07aff,transparent)");toast(["Noooo! 😱","Noooo! 🙈","Noooo! 🤪","Noooo! 😹","Noooo! 🐵"][Math.floor(Math.random()*5)],"bad")}
+function mark(it,ok){it.done=true;if(ok)SC+=it.pts;else WRONG.push(it.label)}
+/* MCQ */
+function pickM(id,ti,qi,i,btn){var it=item(id);if(it.done)return;var q=T[ti].mcq[qi],d=document.getElementById(id),bs=d.querySelectorAll(".opt"),ok=i===q[2];
+ for(var k=0;k<bs.length;k++)bs[k].disabled=true;bs[q[2]].classList.add("right");var f=d.querySelector(".fb");
+ mark(it,ok);if(ok){d.classList.add("ok-card");f.innerHTML='<span class="good">Correct! ⭐</span>';yes(btn)}else{btn.classList.add("wrongc");d.classList.add("no-card");f.innerHTML='<span class="bad">Wrong.</span> Correct answer: '+L[q[2]]+'. '+esc(q[1][q[2]]);no(d)}}
+/* typed */
+function chkTyped(id,list,mark_,isCard){var it=item(id);if(it.done)return;var inp=document.getElementById(id+"i");if(!inp.value.trim()){inp.focus();return}
+ var ok=false;for(var k=0;k<list.length;k++)if(norm(inp.value)===norm(list[k]))ok=true;inp.disabled=true;document.getElementById(id+"b").disabled=true;mark(it,ok);
+ inp.classList.add(ok?"ok":"no");var card=document.getElementById(id);
+ if(ok){if(isCard){card.classList.add("ok-card");document.getElementById(id+"f").innerHTML='<span class="good">Correct! ⭐</span>'}yes(inp)}
+ else{var a=document.getElementById(id+"a");if(a)a.textContent="→ "+list[0];if(isCard){card.classList.add("no-card");document.getElementById(id+"f").innerHTML='<span class="bad">Wrong.</span> Correct answer: '+esc(list[0])}no(inp)}}
+function chkC(ti,b){chkTyped("c"+ti+"_"+b,T[ti].cl[b],0,false)}
+function chkF(ti,fi){chkTyped("f"+ti+"_"+fi,T[ti].form[fi][1],0,true)}
+/* sentence builder */
+function addW(id,b){if(item(id).done||b.classList.contains("used"))return;b.classList.add("used");var c=document.createElement("button");c.className="chip put";c.textContent=b.getAttribute("data-w");c.onclick=function(){if(item(id).done)return;c.remove();b.classList.remove("used")};c._src=b;document.getElementById(id+"t").appendChild(c)}
+function clrW(id){if(item(id).done)return;document.getElementById(id+"t").innerHTML="";document.querySelectorAll("#"+id+"w .chip").forEach(function(c){c.classList.remove("used")})}
+function chkO(ti,oi){var id="o"+ti+"_"+oi,it=item(id);if(it.done)return;var tr=document.getElementById(id+"t"),ws=[].map.call(tr.children,function(c){return c.textContent});
+ if(!ws.length)return;var s=norm(ws.join(" ")),ok=false,L2=T[ti].ord[oi][1];for(var k=0;k<L2.length;k++)if(s===norm(L2[k]))ok=true;
+ var card=document.getElementById(id);card.querySelectorAll("button").forEach(function(b){b.disabled=true});mark(it,ok);var f=document.getElementById(id+"f");
+ if(ok){card.classList.add("ok-card");f.innerHTML='<span class="good">Correct! ⭐ '+esc(L2[0])+'.</span>';yes(tr)}else{card.classList.add("no-card");f.innerHTML='<span class="bad">Wrong.</span> Correct answer: '+esc(L2[0])+'.';no(card)}}
+/* finish */
+var fin=false;
+function finish(){if(fin)return;var name=document.getElementById("sname").value.trim();if(!name){alert("Please write your name first.");document.getElementById("sname").focus();scrollTo(0,0);return}
+ ITEMS.forEach(function(it){if(!it.done){it.done=true;WRONG.push(it.label+" (no answer)");var e=document.getElementById(it.id);if(e&&e.classList.contains("q"))e.classList.add("no-card");var f=document.getElementById(it.id+"f");if(f)f.innerHTML='<span class="bad">No answer.</span> Correct answer: '+esc(it.ans);var a=document.getElementById(it.id+"a");if(a)a.textContent="→ "+it.ans;
+  var m=document.querySelectorAll("#"+it.id+" button,#"+it.id+" input");m.forEach(function(x){x.disabled=true});if(e&&e.classList.contains("q")&&it.id[0]=="m"){e.querySelector(".fb").innerHTML='<span class="bad">No answer.</span> Correct answer: '+esc(it.ans)}}});
+ fin=true;var pct=Math.round(SC/TOTAL*100);
+ var msg="Name: "+name+"\nPrimary 6 English Review\nScore: "+SC+" / "+TOTAL;
+ var r=document.getElementById("result");r.style.display="block";
+ var ch=pct>=80?"🎉 Excellent! 🎉":(pct>=50?"👍 Good job!":"💪 Keep trying!");
+ r.innerHTML='<div>'+esc(name)+'</div><div class="big">'+SC+' / '+TOTAL+'</div><div>'+ch+' ('+pct+'%)</div>'+(WRONG.length?'<p style="text-align:left">Mistakes ('+WRONG.length+'): '+esc(WRONG.join(" | "))+'</p>':'<p>No mistakes! 🌟</p>')+'<a class="wa" href="https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Send my result to Mr Ali on WhatsApp</a>';
+ r.scrollIntoView({behavior:"smooth"});if(pct>=50){balloons();burst(innerWidth/2,200,40)}}
+</script></body></html>
